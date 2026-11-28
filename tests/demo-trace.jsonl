@@ -1,0 +1,20 @@
+{"action_scope": "sqlite calendar only", "cost_usd": 0, "messages": 5, "step": "trigger"}
+{"cost_usd": 0, "index": 1, "schedule_score": 0.994, "step": "triage"}
+{"cost_usd": 0, "end": "2026-11-30T10:30:00+00:00", "index": 1, "start": "2026-11-30T10:00:00+00:00", "step": "tool_call", "tool": "calendar.reserve"}
+{"cost_usd": 0, "index": 1, "result": "booked", "step": "tool_result"}
+{"cost_usd": 0, "index": 2, "schedule_score": 0.994, "step": "triage"}
+{"cost_usd": 0, "end": "2026-11-30T10:45:00+00:00", "index": 2, "start": "2026-11-30T10:15:00+00:00", "step": "tool_call", "tool": "calendar.reserve"}
+{"cost_usd": 0, "index": 2, "result": "overlap", "step": "tool_result"}
+{"cost_usd": 0, "index": 3, "schedule_score": 0.994, "step": "triage"}
+{"cost_usd": 0, "index": 3, "reason": "not in authenticated sandbox manifest", "step": "held"}
+{"cost_usd": 0, "index": 4, "schedule_score": 0.054, "step": "triage"}
+{"cost_usd": 0, "destination": "non-scheduling trace", "index": 4, "step": "filed"}
+{"cost_usd": 0, "index": 5, "schedule_score": 0.994, "step": "triage"}
+{"cost_usd": 0, "end": "2026-11-30T10:30:00+00:00", "index": 5, "start": "2026-11-30T10:00:00+00:00", "step": "tool_call", "tool": "calendar.reserve"}
+{"cost_usd": 0, "index": 5, "result": "duplicate", "step": "tool_result"}
+{"calendar_events": 1, "cost_usd": 0, "step": "done"}
+{"action_scope": "sqlite calendar only", "cost_usd": 0, "messages": 5, "step": "trigger"}
+{"cost_usd": 0, "index": 1, "schedule_score": 0.994, "step": "triage"}
+{"cost_usd": 0, "end": "2026-11-30T10:30:00+00:00", "index": 1, "start": "2026-11-30T10:00:00+00:00", "step": "tool_call", "tool": "calendar.reserve"}
+{"cost_usd": 0, "reason": "operator kill switch", "step": "stopped"}
+{"calendar_events": 0, "cost_usd": 0, "step": "done"}
